@@ -1,6 +1,6 @@
-"""0144: existing DISABLED subscriptions keep being lifted by a channel return, once.
+"""0145: existing DISABLED subscriptions keep being lifted by a channel return, once.
 
-Who disabled an existing subscription is unknown, and until 0144 re-subscribing
+Who disabled an existing subscription is unknown, and until 0145 re-subscribing
 lifted every DISABLED one. A channel pause in progress at upgrade time must still
 end when the user comes back, so existing DISABLED rows get the mark; nothing else
 does, and a repeated upgrade does not re-mark anything.
@@ -22,7 +22,7 @@ pytestmark = pytest.mark.postgres
 
 
 async def test_channel_pause_migration_marks_only_existing_disabled(postgres_database):
-    migration = _load('0144_subscription_channel_pause.py')
+    migration = _load('0145_subscription_channel_pause.py')
     async with postgres_engine(postgres_database, list(Base.metadata.sorted_tables)) as engine:
         async with engine.begin() as conn:
 

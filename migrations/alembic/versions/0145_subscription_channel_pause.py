@@ -4,16 +4,16 @@ Re-subscribing to the required channel must lift only the pause the channel
 policy set itself, not a DISABLED that came from an administrator, the panel
 (webhook ``user.disabled``) or another policy.
 
-Revision ID: 0144
-Revises: 0143
+Revision ID: 0145
+Revises: 0144
 """
 
 import sqlalchemy as sa
 from alembic import op
 
 
-revision = '0144'
-down_revision = '0143'
+revision = '0145'
+down_revision = '0144'
 branch_labels = None
 depends_on = None
 
