@@ -1,4 +1,4 @@
-"""0145: the panel-disable mark starts empty and the upgrade is repeatable.
+"""0146: the panel-disable mark starts empty and the upgrade is repeatable.
 
 Who disabled an existing subscription is unknown, so nothing is marked: only
 panel disables reported after the upgrade are told apart.
@@ -24,7 +24,7 @@ def _columns(sync) -> set[str]:
 
 
 async def test_panel_disable_migration_adds_an_empty_mark(postgres_database):
-    migration = _load('0145_subscription_panel_disable.py')
+    migration = _load('0146_subscription_panel_disable.py')
     async with postgres_engine(postgres_database, list(Base.metadata.sorted_tables)) as engine:
         async with engine.begin() as conn:
 
