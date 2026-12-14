@@ -3331,7 +3331,7 @@
 - `migrations/alembic/versions/0145_subscription_channel_pause.py` — Python-модуль
   Классы: нет
   Функции: `upgrade`, `downgrade`
-- `migrations/alembic/versions/0145_subscription_panel_disable.py` — Python-модуль
+- `migrations/alembic/versions/0146_subscription_panel_disable.py` — Python-модуль
   Классы: нет
   Функции: `upgrade`, `downgrade`
 
